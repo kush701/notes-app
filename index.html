@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>📝 My Notes</h1>
+            <p>Write down your thoughts and ideas</p>
+        </header>
+
+        <div class="note-form">
+            <input type="text" id="noteTitle" placeholder="Enter note title">
+
+            <textarea id="noteContent" placeholder="Write your note here..."></textarea>
+
+            <button id="saveBtn">Add Note</button>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search your notes...">
+        </div>
+
+        <h2>Your Notes</h2>
+
+        <div id="notesContainer" class="notes-container">
+            <!-- Notes will appear here -->
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
