@@ -39,4 +39,5 @@ This project uses browser Local Storage to save notes.
 
 ## Author
 
-Kush
+Kusumitha
+
